@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>ثبت</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./images/small_logo.png" />
+    <!-- css librarys -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!-- css main files -->
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+  </head>
+  <body class="d-flex align-items-center justify-content-center">
+    <main class="container mt-5">
+      <!-- the main title -->
+      <div class="title"><h1>قم بالحفظ معانا</h1></div>
+      <!-- screen result (video || audio) ifram (X) -->
+      <section
+        class="result w-100 d-flex align-items-center justify-content-center flex-column"
+      >
+        <audio src="" id="videoPlayer" controls class="my-5"></audio>
+      </section>
+      <!-- control part -->
+      <section
+        class="controls-video d-flex flex-column align-items-center gap-3 mt-3"
+      >
+        <!-- btn controls -->
+        <div class="btns-controls">
+          <button class="btn btn-primary" id="startBtn">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <button class="btn btn-success" id="stopBtn">
+            <i class="fa-solid fa-stop"></i>
+          </button>
+          <button class="btn btn-danger" id="resetBtn">
+            <i class="fa-solid fa-arrow-rotate-left"></i>
+          </button>
+        </div>
+        <!-- inputs  -->
+        <section class="input-section w-100 text-center">
+          <!-- main input (take file) -->
+          <div class="main-input my-4 d-flex flex-column gap-3 w-100">
+            <h3>قم برفع فديوا او ملف صوتي</h3>
+            <input type="file" class="inputFile" id="fileInput" />
+          </div>
+
+          <div
+            class="input-controls d-none mt-4 mx-0 pb-5 row justify-content-center text-center align-items-center"
+          >
+            <div class="col-12 col-lg-4">
+              <h5>أدخل نقطة البداية</h5>
+              <input type="number" placeholder="أدخل نقطة البداية" id="" />
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <h5>أدخل نقطة النهاية</h5>
+              <input type="number" placeholder="أدخل نقطة النهاية" id="" />
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <h5>عدد التكرارات</h5>
+              <input type="number" placeholder="أدخل عدد التكرارات" id="" />
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- js librarys -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <!-- js main files -->
+    <script src="main.js"></script>
+  </body>
+</html>
